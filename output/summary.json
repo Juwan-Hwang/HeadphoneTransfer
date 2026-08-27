@@ -1,0 +1,13 @@
+{
+  "source_headphone": "source",
+  "target_headphone": "target",
+  "recommended_preamp_db": -13.94,
+  "max_boost_db": 13.94,
+  "max_cut_db": -6.66,
+  "fir_reconstruction_error_rms_db": 0.0086,
+  "fir_configuration": {
+    "taps": 16384,
+    "sample_rate_hz": 48000,
+    "phase_mode": "minimum"
+  }
+}

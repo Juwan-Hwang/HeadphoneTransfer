@@ -1,0 +1,175 @@
+{
+  "compiler": "Headphone Transfer Function Compiler (HTFC)",
+  "version": "1.0.0",
+  "generated_at": "2026-08-27T17:33:35.907519+00:00",
+  "source": {
+    "file": "source.csv",
+    "name": "source",
+    "data_points": 695,
+    "sha256": "2b69b53d60624c179cc17779243230a9fffd0374d50958281699d249ded64724"
+  },
+  "target": {
+    "file": "target.csv",
+    "name": "target",
+    "data_points": 695,
+    "sha256": "7833c87ea513aba60d6580ea0ff4b5a9843c69f3deaa8c780d3d36759a80902b"
+  },
+  "artifacts": {
+    "fir_wav_file": "transfer_filter.wav",
+    "fir_wav_sha256": "914495a37c2bd1c1d3f7b59ca2bfbaae3ee85fdb44f514c6927aa42762b4acd4"
+  },
+  "algorithm": {
+    "fir_method": "discrete_symmetric_real_cepstrum",
+    "fft_size": 65536,
+    "taps": 16384,
+    "sample_rate_hz": 48000,
+    "phase_mode": "minimum",
+    "group_delay_samples": 0.0,
+    "window": null,
+    "interpolation": "log_frequency_linear_db"
+  },
+  "normalization": {
+    "mode": "1k",
+    "reference_frequency_hz": 1000.0,
+    "source_offset_db": 0.0008,
+    "target_offset_db": -0.0045,
+    "warning": "1kHz single-frequency alignment assumes identical measurement rigs and insertion depths. For cross-database or unknown pairs, 'mean' (200-4000Hz) mode is recommended."
+  },
+  "transfer_quality": {
+    "tdi": {
+      "tdi_score": 0.662,
+      "difficulty_rating": "Hard (High boost/cut, significant headroom required)",
+      "max_boost_db": 13.94,
+      "max_cut_db": -6.66,
+      "peak_excursion_db": 13.94,
+      "rms_eq_db": 3.81,
+      "spectral_roughness": 45.7483,
+      "components": {
+        "n_boost": 0.697,
+        "n_energy": 0.381,
+        "n_roughness": 1.0
+      }
+    },
+    "tvs": {
+      "tvs_score": 1.0,
+      "confidence_level": "High Confidence (Strong mathematical & acoustic consistency)",
+      "limitations": []
+    }
+  },
+  "transfer_statistics": {
+    "min_eq_db": -6.66,
+    "max_eq_db": 13.94,
+    "mean_eq_db": 0.01,
+    "recommended_preamp_db": -13.94
+  },
+  "verification": {
+    "sparse_grid": {
+      "points": 695,
+      "max_absolute_error_db": 0.0602,
+      "rms_error_db": 0.0077,
+      "band_breakdown": {
+        "sub_bass_20_60hz": {
+          "range_hz": [
+            20.0,
+            60.0
+          ],
+          "rms_error_db": 0.0178,
+          "max_error_db": 0.0602
+        },
+        "bass_60_250hz": {
+          "range_hz": [
+            60.0,
+            250.0
+          ],
+          "rms_error_db": 0.0064,
+          "max_error_db": 0.0223
+        },
+        "midrange_250_5000hz": {
+          "range_hz": [
+            250.0,
+            5000.0
+          ],
+          "rms_error_db": 0.0015,
+          "max_error_db": 0.0082
+        },
+        "treble_5000_10000hz": {
+          "range_hz": [
+            5000.0,
+            10000.0
+          ],
+          "rms_error_db": 0.0006,
+          "max_error_db": 0.0029
+        },
+        "air_10000_20000hz": {
+          "range_hz": [
+            10000.0,
+            20000.0
+          ],
+          "rms_error_db": 0.0003,
+          "max_error_db": 0.0009
+        }
+      }
+    },
+    "dense_grid": {
+      "points": 65536,
+      "frequency_range_hz": [
+        20.0,
+        20000.0
+      ],
+      "max_absolute_error_db": 0.0653,
+      "rms_error_db": 0.0086,
+      "band_breakdown": {
+        "sub_bass_20_60hz": {
+          "range_hz": [
+            20.0,
+            60.0
+          ],
+          "rms_error_db": 0.0172,
+          "max_error_db": 0.0653
+        },
+        "bass_60_250hz": {
+          "range_hz": [
+            60.0,
+            250.0
+          ],
+          "rms_error_db": 0.0068,
+          "max_error_db": 0.0237
+        },
+        "midrange_250_5000hz": {
+          "range_hz": [
+            250.0,
+            5000.0
+          ],
+          "rms_error_db": 0.0054,
+          "max_error_db": 0.0113
+        },
+        "treble_5000_10000hz": {
+          "range_hz": [
+            5000.0,
+            10000.0
+          ],
+          "rms_error_db": 0.0054,
+          "max_error_db": 0.0081
+        },
+        "air_10000_20000hz": {
+          "range_hz": [
+            10000.0,
+            20000.0
+          ],
+          "rms_error_db": 0.0054,
+          "max_error_db": 0.0059
+        }
+      }
+    }
+  },
+  "physical_validation_schema": {
+    "status": "pending_physical_experiment",
+    "sub_bass_rms_db": null,
+    "bass_rms_db": null,
+    "midrange_rms_db": null,
+    "treble_rms_db": null,
+    "air_rms_db": null,
+    "notes": "Physical closed-loop in-situ measurements on 711 coupler."
+  },
+  "acoustic_status": "Digital-Domain Validated (Acoustic-Domain Physical Closed-Loop Unverified)"
+}

@@ -1,0 +1,5 @@
+# Equalizer APO Configuration
+# HeadphoneTransfer: Source -> Target Matching
+Preamp: -13.9 dB
+Convolution: transfer_filter.wav
+Channel: all
